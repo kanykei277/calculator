@@ -4,6 +4,6 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: "/calculator",
+  base: "/https://github.com/kanykei277/calculator.git",
 
 })
